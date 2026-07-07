@@ -28,7 +28,7 @@ APP_CONTACT = "oh@nah.com"  # any email, just used for their logs
 
 # Shown as a clickable link on the splash screen and in the main window's
 # footer. Update this one line if it ever needs to change.
-GITHUB_URL = "https://github.com/Mahdi-Roman"
+GITHUB_URL = "https://github.com/Mahdi-R0mAn"
 
 # ---------------------------------------------------------------------------
 # Where should finished files be saved by default, and where do we
