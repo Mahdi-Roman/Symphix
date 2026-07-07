@@ -83,7 +83,7 @@ utils/      shared helpers - config, logging, crash reporting, file paths
 
 ## License
 
-Copyright (C) 2026 Mahdi Elhaei ~Roman
+Copyright (C) 2026 Mahdi Elhaei ~R0m4n
 
 Symphix is licensed under the GNU General Public License v3.0.
 
@@ -91,7 +91,7 @@ See the [LICENSE](LICENSE) file for the full license text.
 
 ## Author
 
-Made by [Mahdi Elhaei ~Roman][def] — feel free to open an issue or reach out with suggestions.
+Made by [Mahdi Elhaei ~R0m4n][def] — feel free to open an issue or reach out with suggestions.
 
 
 [def]: https://github.com/Mahdi-Roman
