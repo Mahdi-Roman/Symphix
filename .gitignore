@@ -1,0 +1,44 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+*.env
+
+# Logs
+*.log
+
+# PyInstaller temporary build files
+build/
+
+# Ignore all dist contents by default
+dist/*
+
+# But keep the Symphix executable
+!dist/Symphix.exe
+
+# Keep PyInstaller spec file
+!Symphix.spec
+
+# Ignore any folder named "cach dump" anywhere
+cach dump/
+**/cach dump/
+
+# Ignore common temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+Thumbs.db
+.DS_Store

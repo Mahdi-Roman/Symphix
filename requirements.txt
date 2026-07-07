@@ -1,0 +1,9 @@
+# All of these are free and open-source. Install with:
+#   pip install -r requirements.txt
+ 
+PySide6==6.7.2          # Modern GUI framework (Qt for Python)
+pyacoustid==1.3.0        # Audio fingerprinting + AcoustID lookup
+musicbrainzngs==0.7.1    # Official MusicBrainz API client (metadata)
+mutagen==1.47.0          # Reads/writes tags into MP3, FLAC, M4A, etc.
+requests==2.32.3         # Simple HTTP requests (used for cover art + lyrics)
+ 

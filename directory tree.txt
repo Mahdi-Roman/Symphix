@@ -1,0 +1,48 @@
+symphix/
+│
+├── .gitignore
+├── README.md
+├── main.py                        ← real entry point (used for both dev + the .exe build)
+├── requirements.txt
+├── debug_acoustid.py              ← leftover diagnostic script from early debugging (see note below)
+│
+├── assets/
+│   ├── logo.png                   ← in-window logo graphic
+│   ├── icon.ico                   ← .exe file icon (local-only, made by you)
+│   ├── title-bar.ico              ← window/taskbar icon (local-only, made by you)
+│   └── intro.gif                  ← splash screen animation (local-only)
+│
+├── bin/
+│   └── fpcalc.exe                 ← bundled Chromaprint binary (local-only)
+│
+├── core/
+│   ├── __init__.py
+│   ├── fingerprint.py             ← song identification (AcoustID/Chromaprint)
+│   ├── metadata.py                ← clean metadata lookup (MusicBrainz)
+│   ├── coverart.py                ← cover art fetching (Cover Art Archive)
+│   ├── lyrics.py                  ← lyrics fetching (LRCLIB + lyrics.ovh)
+│   ├── tagger.py                  ← writes tags/cover/lyrics into files
+│   └── pipeline.py                ← orchestrates all of the above per file
+│
+├── gui/
+│   ├── __init__.py
+│   ├── main_window.py             ← the main application window
+│   ├── styles.py                  ← the app's visual theme (QSS + colors)
+│   ├── splash_screen.py           ← intro/loading screen
+│   ├── toast.py                   ← transient notification popups
+│   ├── manual_entry_dialog.py     ← popup for unidentified songs
+│   └── debug_console_dialog.py    ← built-in developer testing tool
+│
+├── workers/
+│   ├── __init__.py
+│   └── batch_worker.py            ← background thread that runs the pipeline
+│
+└── utils/
+    ├── __init__.py
+    ├── config.py                  ← app settings, API key, GitHub URL
+    ├── paths.py                   ← resolves bundled resource paths (dev + exe)
+    ├── filenames.py                ← builds safe "Artist - Title.ext" names
+    ├── network.py                 ← shared HTTP retry/error logic
+    ├── logger.py                  ← classifies log message severity/color
+    ├── crash_log.py               ← crash logging + safety net
+    └── no_console.py              ← suppresses subprocess console flashing
